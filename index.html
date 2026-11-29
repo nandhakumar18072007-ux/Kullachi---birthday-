@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ta">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Kullachi 💗</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:Georgia,'Times New Roman',serif;background:linear-gradient(145deg,#fff4fa,#ffd9eb,#f9b8d7);color:#a52c6c;min-height:100vh;overflow-x:hidden}
+main{max-width:520px;margin:auto;min-height:100vh;padding:22px 18px 50px;text-align:center;position:relative}
+h1{font-size:clamp(30px,8vw,45px);font-style:italic;margin:20px 0}h2{font-size:25px;font-style:italic}
+p{line-height:1.7;color:#8e3762}.panel{background:#fff9fcdd;border:1px solid #ffc0dc;border-radius:25px;padding:22px;margin:18px 0;box-shadow:0 10px 30px #d65a9222}
+button{border:0;border-radius:30px;background:linear-gradient(90deg,#f05aa2,#d82f7f);color:white;padding:13px 23px;font-size:16px;margin:8px;box-shadow:0 5px 12px #d92e7e33}
+input{padding:13px;border:1px solid #f2a6ca;border-radius:14px;width:75%;font-size:18px;text-align:center}
+.screen{display:none}.screen.active{display:block}.float{font-size:30px;animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-13px)}}
+.balloons{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;font-size:58px;margin:25px}.balloon{cursor:pointer;transition:.2s}.balloon:active{transform:scale(.7)}
+.letter{text-align:left;white-space:pre-line;font-size:17px}.gift{font-size:75px;cursor:pointer}.small{font-size:13px;color:#b96a91}
+.hearts{position:fixed;bottom:-40px;animation:rise 7s linear infinite;opacity:.65;pointer-events:none}@keyframes rise{to{transform:translateY(-110vh) rotate(30deg);opacity:0}}
+</style></head><body><main>
+<section id="s0" class="screen active"><div class="float">💗 🌸 💗</div><h1>For My Best Friend</h1>
+<div class="panel"><p>ஒரு special surprise உனக்காக, Kullachi 💕</p><p>Surprise திறக்க password உள்ளிடு</p><input id="pass" inputmode="numeric" maxlength="4" placeholder="••••"><br><button onclick="unlock()">Open Surprise 💌</button><p class="small" id="err"></p></div></section>
+<section id="s1" class="screen"><div class="float">🎀 🧸 🎂</div><h1>Happy Birthday,<br>Kullachi! 💗</h1><p>To my wonderful best friend — இன்று உன் நாள்!</p><div class="panel"><div style="font-size:70px">🐰 🎂 🧸</div><p>நம் friendship-க்கு ஒரு சின்ன celebration. இந்த surprise உனக்காக!</p></div><button onclick="show(2)">Continue 💕</button></section>
+<section id="s2" class="screen"><h2>Pop the balloons 🎈</h2><p>ஒவ்வொரு balloon-ஐயும் touch பண்ணு!</p><div class="balloons" id="balloons"></div><p id="count">0 / 4</p></section>
+<section id="s3" class="screen"><h2>Make a wish 🕯️</h2><div class="panel"><div style="font-size:90px" id="cake">🎂</div><p>உன் மனசுக்குள் ஒரு நல்ல wish பண்ணிக்கோ!</p><button onclick="document.getElementById('cake').textContent='✨🎂✨';show(4)">Wish made! ✨</button></div></section>
+<section id="s4" class="screen"><h2>A bouquet for you 🌹</h2><div class="panel"><div style="font-size:82px">💐</div><p>நம்ம friendship போலவே இந்த பூக்களும் அழகாக இருக்கட்டும்!</p><p>Keep blooming, keep smiling 🌷</p></div><button onclick="show(5)">Read my message 💗</button></section>
+<section id="s5" class="screen"><h2>To my Best Friend 💌</h2><div class="panel letter">Dear Kullachi,
+
+இனிய பிறந்தநாள் வாழ்த்துகள்! 🎂💗
+
+என் best friend-ஆ இருக்கிறதுக்கு ரொம்ப நன்றி. நம்ம friendship-ல இருக்கும் சின்னச் சின்ன memories எல்லாம் எப்போதும் special.
+
+உன் வாழ்க்கையில் சந்தோஷம், நிம்மதி, நல்ல வாய்ப்புகள் நிறைய கிடைக்கட்டும். நீ நினைக்கும் நல்ல விஷயங்கள் எல்லாம் நடக்கட்டும்.
+
+எப்போதும் இப்படியே சிரித்துக்கொண்டே இரு. உன் birthday உனக்கு அழகான நினைவுகளால் நிறையட்டும்!
+
+Happy Birthday, Bestie! 🌸
+
+— With friendship & love 💗</div><button onclick="show(6)">Read One More Message 💌</button></section>
+<section id="s6" class="screen"><h2>One More Message 💌</h2>
+<div class="panel letter">Dear Kullachi,
+
+Happy Birthday to someone truly special! 🎂
+
+You are my favourite 😊
+My happiness ❤️‍🩹
+
+Unexpected-ஆ என் life-ல நீ வந்த, ஆனா என் life-ல நீ ஒரு best part-னு சொல்லலாம் ❤️
+
+உன் கூட இருக்கும்போதெல்லாம் நான் ரொம்ப happy-ஆ இருந்தேன். நீ என்னை ரொம்ப நல்லா பார்த்துக்கிட்ட. 😘
+
+உனக்கு யாரும் இல்லன்னு நினைக்காத. உனக்காக நான் இருந்தேன், இருக்கிறேன், இனிமேலும் உனக்காக இருப்பேன். 🫂
+
+நீ நினைச்சதெல்லாம் உனக்கு கண்டிப்பா நடக்கும்னு நான் God கிட்ட வேண்டிக்கிறேன். 📿 உனக்கு எந்த help வேணும்னாலும் என்கிட்ட கேள்; உனக்காக என்னால் முடிந்ததைச் செய்வேன். 💗
+
+Life full-ஆ happy-ஆவும் சந்தோஷமாவும் இரு. 🥰
+
+God bless you 💫
+
+Here's to celebrating you today and always! 🎉
+
+With love and best wishes,
+Your Special Someone 💝
+
+தோழன்</div><button onclick="show(7)">Final Surprise 🎁</button></section>
+<section id="s7" class="screen"><h2>One Last Surprise 🎁</h2><p>Gift-ஐ touch பண்ணு!</p><div class="panel"><div class="gift" onclick="document.getElementById('final').style.display='block'">🎁</div><div id="final" style="display:none"><div style="font-size:55px">💖🐻💖</div><h2>Best Friends, Always! 🌸</h2><p>Once again, Happy Birthday Kullachi! 🥳</p></div></div><button onclick="show(1)">Replay ↻</button></section><h2>One Last Surprise 🎁</h2><p>Gift-ஐ touch பண்ணு!</p><div class="panel"><div class="gift" onclick="document.getElementById('final').style.display='block'">🎁</div><div id="final" style="display:none"><div style="font-size:55px">💖🐻💖</div><h2>Best Friends, Always! 🌸</h2><p>Once again, Happy Birthday Kullachi! 🥳</p></div></div><button onclick="show(1)">Replay ↻</button></section>
+<p class="small">A little surprise made with 💗</p></main>
+<script>
+function show(n){document.querySelectorAll('.screen').forEach(x=>x.classList.remove('active'));document.getElementById('s'+n).classList.add('active');window.scrollTo(0,0)}
+function unlock(){if(document.getElementById('pass').value==='2912')show(1);else document.getElementById('err').textContent='Password தவறு. சரியான password: 2912'}
+let popped=0;const b=document.getElementById('balloons');['you','are','my','special'].forEach((word)=>{let e=document.createElement('span');e.className='balloon';e.textContent='🎈';e.setAttribute('aria-label','Pop balloon');e.onclick=()=>{if(e.textContent==='🎈'){e.textContent=word;e.style.fontSize='clamp(23px,6vw,32px)';e.style.fontWeight='bold';e.style.display='grid';e.style.placeItems='center';e.style.minHeight='90px';e.style.background='#ffe5f1';e.style.border='2px solid #f3a4c8';e.style.borderRadius='18px';popped++;document.getElementById('count').textContent=popped+' / 4';if(popped===4)setTimeout(()=>show(3),1100)}};b.appendChild(e)});
+for(let i=0;i<12;i++){let h=document.createElement('span');h.className='hearts';h.textContent=['💗','💕','🌸'][i%3];h.style.left=(i*8+3)+'%';h.style.animationDelay=(i%7)+'s';h.style.fontSize=(16+i%4*6)+'px';document.body.appendChild(h)}
+</script></body></html>
